@@ -1,5 +1,12 @@
 Consider flashing your mainboard before mounting it!
 
+# Mainboard prep
+Insert jumpers into the pins shown below
+
+![jumpers](https://github.com/user-attachments/assets/983539a4-dbbc-4e22-97b7-d2b724d345a1)
+
+These should be the ONLY jumpers on the board
+
 # Teardown
 I found this step to be relatively straightforward, there is an official Makerbot teardown guide.
 
