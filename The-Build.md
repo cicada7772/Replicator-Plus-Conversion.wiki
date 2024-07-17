@@ -52,3 +52,6 @@ Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown
 [INSERT PICTURE OF THAT]
 
 Reattach the shroud with the clips and 3 screws.
+# Wiring
+Everyone loves wiring, so lets get right into it! I've made a wiring diagram, connect the wires as shown below.
+
