@@ -8,12 +8,15 @@ I found this step to be relatively straightforward, there is an official Makerbo
 The power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
 ## Toolhead
 The toolhead should be completely disassembled, the 5010 blower fan and the plastic housing are the only parts needed, everything else can be scrapped. The plastic housing should be reassembled to the state shown below.
+
 ![IMG_20240717_130408](https://github.com/user-attachments/assets/92706a0d-48ca-4d2f-8725-73b93bbaf8fb)
 If you are so inclined you could glue the led back into place and extend the wires. 
+
 ## Bed
 If you do not plan to replace the bed skip this step. otherwise remove to build surface by pulling the handle toward you, and remove the plate with all the holes in it by raising the bed all the way to the top of the printer and unscrewing the 3 hex screws from the underside.
 # Modification
 I chose to mount the new power supply upright so the fan could pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. the back of the printer should look like this (the screw holes for the power supply are circled in red):
+
 ![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
 
 # Assembly
@@ -24,14 +27,21 @@ Start by wiring your power supply to your power inlet, follow the regulations in
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
 ![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
+
 now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using m3*8 screws.
 ## Extruder
 This guide is for the e3d Hemera xs extruder. 
 
+You likely want to extend the wires on the stock fan to reach the back of the printer, and mount your duct before mounting the extruder.
+
 Insert a M3*16 SHCS into the hole shown.
+
 ![hemeramount](https://github.com/user-attachments/assets/5ecb2547-bf60-4d71-ae21-f92c9769c80c)
+
 Now turn the part over and insert M3*10 SHCS in the deeper holes and M3*4 SHCS in the shallow holes. All the screws should sit flush, the bottom four screws should protrude 3.0mm +-0.25mm. Attach the hemera as shown below.
+
 ![image](https://github.com/user-attachments/assets/65beff34-302a-4bbd-9aad-264c9087cb29)
+
 Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown below.
 
 [INSERT PICTURE OF THAT]
