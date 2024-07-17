@@ -15,3 +15,11 @@ If you do not plan to replace the bed skip this step. otherwise remove to build 
 # Modification
 I chose to mount the new power supply upright so the fan could pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. the back of the printer should look like this (the screw holes for the power supply are circled in red):
 ![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
+
+# Assembly
+The fun part
+## Power supply
+Start by wiring your power supply to your power inlet, follow the regulations in your country. make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect [INSERT LENGTH] 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
+## Mainboard
+First orient the 3d printed mount such that the slot lines up with the grid pattern on the back of the printer, and the 
+ 
