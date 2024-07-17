@@ -1,5 +1,6 @@
 # Teardown
-I found this step to be relatively straightforward, there is an official Makerbot teardown guide. Follow steps 1,2,6,7,11 **ONLY**
+I found this step to be relatively straightforward, there is an official Makerbot teardown guide. 
+Follow steps 1,2,6,7,11 **ONLY**
 ## Back
 I removed the mainboard and the spool holder by removing screws, the power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
 ## Toolhead
