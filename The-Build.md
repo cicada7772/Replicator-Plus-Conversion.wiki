@@ -56,9 +56,15 @@ Now turn the part over and insert M3*10 SHCS in the deeper holes and M3*4 SHCS i
 
 Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown below.
 
-[INSERT PICTURE OF THAT]
+[ PICTURE COMING SOON(TM) ]
 
 Reattach the shroud with the clips and 3 screws.
 # Wiring
 Everyone loves wiring, so lets get right into it! I've made a wiring diagram, connect the wires as shown below.
 
+![wiring diagram makerbot](https://github.com/user-attachments/assets/8bcd4eed-1949-431f-8a4d-ed92cfe519f0)
+
+# Finishing touches
+Attach the bowden tube and ziptie the extruder wires in place. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. Mount the power inlet and put the back panel on.
+
+All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
