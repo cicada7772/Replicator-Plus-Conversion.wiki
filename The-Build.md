@@ -20,6 +20,15 @@ I chose to mount the new power supply upright so the fan could pull in air throu
 The fun part
 ## Power supply
 Start by wiring your power supply to your power inlet, follow the regulations in your country. make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect [INSERT LENGTH] 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
-## Mainboard
-First orient the 3d printed mount such that the slot lines up with the grid pattern on the back of the printer, and the 
+## Mainboard (skr mini e3 v3)
+First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
+![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
+now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using m3*8 screws.
+## Extruder
+This guide is for the e3d Hemera xs extruder. Insert a M3*16 SHCS into the hole shown.
+
+![hemeramount](https://github.com/user-attachments/assets/5ecb2547-bf60-4d71-ae21-f92c9769c80c)
+
+Now turn the part over and insert M3*10 SHCS in the deeper holes and M3*4 SHCS in the shallow holes. Attach the hemera to these four screws.
+
