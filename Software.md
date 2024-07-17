@@ -1,3 +1,5 @@
+# Firmware
+
 BigTreeTech provides pre compiled images for the skr mini here:
 
 https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/raw/master/firmware/V3.0/Klipper/firmware-USB.bin
@@ -11,3 +13,7 @@ https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/raw/master/firmware/V3.0/
 4. insert the microSD card
 5. power on the SKR-mini-E3-V3.0
 6. after a few seconds, the SKR-mini-E3-V3.0 should be flashed
+
+you can remove the SD card after or you can leave it in.
+
+## Software setup
