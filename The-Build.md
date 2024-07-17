@@ -1,3 +1,5 @@
+Consider flashing your mainboard before mounting it!
+
 # Teardown
 I found this step to be relatively straightforward, there is an official Makerbot teardown guide.
 
