@@ -1,8 +1,8 @@
 # Teardown
-I found this step to be relatively straightforward, there is an official Makerbot teardown guide. 
+I found this step to be relatively straightforward, there is an official Makerbot teardown guide. (https://www.manualslib.com/manual/1824920/Makerbot-ReplicatorPlus.html)
 **ONLY FOLLOW THE LISTED STEPS, FURTHER DISASSEMBLY COULD CAUSE IRREPARABLE DAMAGE!** Follow steps 1,2,6,7,11
 ## Back
-I removed the mainboard and the spool holder by removing screws, the power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
+The power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
 ## Toolhead
 The toolhead should be completely disassembled, the 5010 blower fan and the plastic housing are the only parts needed, everything else can be scrapped. The plastic housing should be reassembled to the state shown below.
 ![IMG_20240717_130408](https://github.com/user-attachments/assets/92706a0d-48ca-4d2f-8725-73b93bbaf8fb)
