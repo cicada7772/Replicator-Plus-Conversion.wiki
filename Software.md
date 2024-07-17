@@ -16,4 +16,5 @@ https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/raw/master/firmware/V3.0/
 
 you can remove the SD card after or you can leave it in.
 
-## Software setup
+# Software setup
+Install klipper however you want, I used KIAUH. Once klipper is installed place the `printer.cfg` file from this repo into your klipper install. Make sure to look it over and follow the klipper configuration reference where needed.
