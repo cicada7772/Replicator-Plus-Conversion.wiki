@@ -27,7 +27,7 @@ I chose to mount the new power supply upright so the fan could pull in air throu
 # Assembly
 The fun part
 ## Power supply
-Start by wiring your power supply to your power inlet. I used the instructions from the voron0 manual here.
+I found it easier to wire the power supply while it was outside the printer. I used the instructions from the voron0 manual here.
 
 ![image](https://github.com/user-attachments/assets/72008d0c-4cfc-40e5-8b7f-7e6d6d973648)
 
