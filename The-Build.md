@@ -40,7 +40,7 @@ First orient the 3d printed mount as shown below and then line up the slot with 
  
 ![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
 
-now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using m3*8 screws.
+Now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using m3*8 screws.
 ## Extruder
 This guide is for the e3d Hemera xs extruder. 
 
@@ -48,11 +48,11 @@ You likely want to extend the wires on the stock fan to reach the back of the pr
 
 Insert a M3*16 SHCS into the hole shown.
 
-![hemeramount](https://github.com/user-attachments/assets/5ecb2547-bf60-4d71-ae21-f92c9769c80c)
+![image](https://github.com/user-attachments/assets/798f2425-941a-4455-9b51-07ccefed14a9)
 
-Now turn the part over and insert M3*10 SHCS in the deeper holes and M3*4 SHCS in the shallow holes. All the screws should sit flush, the bottom four screws should protrude 3.0mm +-0.25mm. Attach the hemera as shown below.
+Now turn the part over and insert M3\*16 SHCS in the two top holes and M3\*8 SHCS in the bottom holes. All the screws should sit flush, the bottom four screws should protrude 3.0mm +-0.25mm. Attach the hemera as shown below.
 
-![image](https://github.com/user-attachments/assets/65beff34-302a-4bbd-9aad-264c9087cb29)
+![image](https://github.com/user-attachments/assets/98c5892d-1b5f-45c8-9161-b392b8acd5a3)
 
 Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown below.
 
