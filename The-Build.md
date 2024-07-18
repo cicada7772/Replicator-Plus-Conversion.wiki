@@ -34,7 +34,13 @@ I chose to mount the new power supply upright so the fan could pull in air throu
 # Assembly
 The fun part
 ## Power supply
-Start by wiring your power supply to your power inlet, follow the regulations in your country. make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect [INSERT LENGTH] 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
+Start by wiring your power supply to your power inlet. I used the instructions from the voron0 manual here.
+
+![image](https://github.com/user-attachments/assets/72008d0c-4cfc-40e5-8b7f-7e6d6d973648)
+
+![image](https://github.com/user-attachments/assets/d1c82bc5-2e61-4191-be15-346c2c3821ee)
+
+Make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect [INSERT LENGTH] 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
 ## Mainboard (skr mini e3 v3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
@@ -60,9 +66,14 @@ Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown
 
 Reattach the shroud with the clips and 3 screws.
 # Wiring
-Everyone loves wiring, so lets get right into it! I've made a wiring diagram, connect the wires as shown below.
+Everyone loves wiring! Since wiring can potentially be dangerous and it's hard to make good wiring diagrams, I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
-![wiring diagram makerbot](https://github.com/user-attachments/assets/8bcd4eed-1949-431f-8a4d-ed92cfe519f0)
+* E - Extruder motor
+* Z - bottom center motor
+* A - top left motor
+* B - top right motor
+
+![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
 # Finishing touches
 Attach the bowden tube and ziptie the extruder wires in place. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. Mount the power inlet and put the back panel on.
