@@ -69,6 +69,6 @@ Everyone loves wiring! Since wiring can potentially be dangerous and it's hard t
 ![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
 # Finishing touches
-Attach the bowden tube and ziptie the extruder wires in place, try to keep the probe wires away from the stepper motor wires. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. Mount the power inlet and put the back panel on.
+Attach the bowden tube and ziptie the extruder wires in place, try to keep the probe wires away from the stepper motor wires. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. slide the power inlet into the slot and put the back panel on.
 
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
