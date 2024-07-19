@@ -12,10 +12,7 @@ Follow steps 1,2,6,7,11
 ## Back
 The power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
 ## Toolhead
-The toolhead should be completely disassembled, the 5010 blower fan and the plastic housing are the only parts needed, everything else can be scrapped. The plastic housing should be reassembled to the state shown below.
-
-![IMG_20240717_130408](https://github.com/user-attachments/assets/92706a0d-48ca-4d2f-8725-73b93bbaf8fb)
-If you are so inclined you could glue the led back into place and extend the wires. 
+The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
 
 ## Bed
 If you do not plan to replace the bed skip this step. otherwise remove to build surface by pulling the handle toward you, and remove the plate with all the holes in it by raising the bed all the way to the top of the printer and unscrewing the 3 hex screws from the underside.
@@ -45,19 +42,9 @@ This guide is for the e3d Hemera xs extruder.
 
 You likely want to extend the wires on the stock fan to reach the back of the printer, and mount your duct before mounting the extruder.
 
-Insert a M3*16 SHCS into the hole shown.
+coming soon(TM)
 
-![image](https://github.com/user-attachments/assets/798f2425-941a-4455-9b51-07ccefed14a9)
 
-Now turn the part over and insert M3\*16 SHCS in the two top holes and M3\*8 SHCS in the bottom holes. All the screws should sit flush, the bottom four screws should protrude 3.0mm +-0.25mm. Attach the hemera as shown below.
-
-![image](https://github.com/user-attachments/assets/98c5892d-1b5f-45c8-9161-b392b8acd5a3)
-
-Attach the mount to the toolhead shroud using M3*16 SHCS and M3 hexnuts as shown below.
-
-[ PICTURE COMING SOON(TM) ]
-
-Reattach the shroud with the clips and 3 screws.
 # Wiring
 Everyone loves wiring! Since wiring can potentially be dangerous and it's hard to make good wiring diagrams, I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
