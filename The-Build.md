@@ -40,10 +40,29 @@ Now press fit the slot into the back of the printer (you may need to use a hamme
 ## Extruder
 This guide is for the e3d Hemera xs extruder. 
 
-You likely want to extend the wires on the stock fan to reach the back of the printer, and mount your duct before mounting the extruder.
+You likely want to extend the wires on the stock fan to reach the back of the printer.
 
-coming soon(TM)
+Start by attaching the Hemera to mount 1 with four M3*4 SHCS as illustrated below.
 
+![image](https://github.com/user-attachments/assets/c6fe455d-0e5c-4358-8b16-08d6d377397c)
+
+Attach the mount to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and replacing the screws.
+
+![image](https://github.com/user-attachments/assets/34d7aef6-dc42-41d0-9a99-6d3efbea8d70)
+
+Now mount the 5015 blower on the mount 2 by inserting two M3 hexnuts into the mount, and running two M3x20mm SHCS through the fan.
+
+![image](https://github.com/user-attachments/assets/09152720-baf0-413c-ad48-627bda217c58)
+
+Use three M3*4mm SHCS to attach the duct mount 2 to the other side of the hemera extruder.
+
+![image](https://github.com/user-attachments/assets/1eacdccc-a760-4b9b-b7e5-b85a7b02b06f)
+
+Use the original screws to secure the mount 2 to the top of the metal plate.
+
+![image](https://github.com/user-attachments/assets/ace0013b-5e2c-42d6-8147-0e03e44902bf)
+
+Finally put the part cooling duct where the dovetail is in the mount 2 and secure it with an M2 screw or glue or don't.
 
 # Wiring
 Everyone loves wiring! Since wiring can potentially be dangerous and it's hard to make good wiring diagrams, I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
