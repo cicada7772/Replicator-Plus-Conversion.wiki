@@ -64,6 +64,8 @@ Use the original screws to secure the mount 2 to the top of the metal plate.
 
 Finally put the part cooling duct where the dovetail is in the mount 2 and secure it with an M2 screw or glue or don't.
 
+There are mounting holes on mount 1 for both an accelerometer and a omron/eddy probe.
+
 # Wiring
 Everyone loves wiring! Since wiring can potentially be dangerous and it's hard to make good wiring diagrams, I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
