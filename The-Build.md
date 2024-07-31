@@ -60,7 +60,7 @@ Use the original screws to secure the mount 2 to the top of the metal plate.
 
 ![image](https://github.com/user-attachments/assets/ace0013b-5e2c-42d6-8147-0e03e44902bf)
 
-Finally put the part cooling duct where the dovetail is in the mount 2 and secure it with an M2 screw or glue or don't.
+Finally put the part cooling duct where the dovetail is in the mount 2, depending on your print tolerances you may need to secure it with an M2 screw, glue or not at all.
 
 There are mounting holes on mount 1 for both an accelerometer and a omron/eddy probe.
 
