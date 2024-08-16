@@ -28,44 +28,51 @@ I found it easier to wire the power supply while it was outside the printer. I u
 
 ![image](https://github.com/user-attachments/assets/d1c82bc5-2e61-4191-be15-346c2c3821ee)
 
-Make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect [INSERT LENGTH] 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
+Make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
 ## Mainboard (skr mini e3 v3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
 ![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
 
-Now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using m3*8 screws.
+Now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using M3*8mm SHCS.
 ## Extruder
-This guide is for the e3d Hemera xs extruder. 
+This guide is for the e3d Hemera xs extruder. Make sure to also follow every step in the [Hemera XS manual](https://e3d-online.zendesk.com/hc/en-us/articles/360017204078-Hemera-Direct-V6-Assembly-Guide-Edition-2): 
 
 You likely want to extend the wires on the stock fan to reach the back of the printer.
 
-Start by attaching the Hemera to mount 1 with four M3*4 SHCS as illustrated below.
+Start by attaching the Hemera to mount-1 with four M3*4mm SHCS as illustrated below.
 
-![image](https://github.com/user-attachments/assets/c6fe455d-0e5c-4358-8b16-08d6d377397c)
+![image](https://github.com/user-attachments/assets/a1a23b94-bc30-4fd2-8aca-730703e645ca)
 
-Attach the mount to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and replacing the screws.
+Attach mount-1 to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and inserting four M3*5mm SHCS.
 
 ![image](https://github.com/user-attachments/assets/34d7aef6-dc42-41d0-9a99-6d3efbea8d70)
 
-Now mount the 5015 blower on the mount 2 by inserting two M3 hexnuts into the mount, and running two M3x20mm SHCS through the fan.
+Insert two M3 hexnuts into the hexagon shaped holes in mount-2.
 
-![image](https://github.com/user-attachments/assets/09152720-baf0-413c-ad48-627bda217c58)
+Use three M3*4mm SHCS to attach mount-2 to the other side of the hemera extruder.
 
-Use three M3*4mm SHCS to attach the duct mount 2 to the other side of the hemera extruder.
+![image](https://github.com/user-attachments/assets/a764ff97-589d-4b8b-9f2c-eeed9741c413)
 
-![image](https://github.com/user-attachments/assets/1eacdccc-a760-4b9b-b7e5-b85a7b02b06f)
+Use three M3x8mm SHCS to secure mount-2 to the top of the metal plate.
 
-Use the original screws to secure the mount 2 to the top of the metal plate.
+![image](https://github.com/user-attachments/assets/cc7778d4-8e15-4e90-8882-91424b7fa65a)
 
-![image](https://github.com/user-attachments/assets/ace0013b-5e2c-42d6-8147-0e03e44902bf)
+Put the part cooling duct where the dovetail is in the mount 2, depending on your print tolerances you may need to secure it with an M2 screw. Place the rectangular exhaust of the 5015 blower fan in the top of the duct such that the fan blades are visible. Now secure the fan with two M3*20mm SHCS.
 
-Finally put the part cooling duct where the dovetail is in the mount 2, depending on your print tolerances you may need to secure it with an M2 screw, glue or not at all.
+![image](https://github.com/user-attachments/assets/4d77ca56-e06e-4e3b-8abf-ce298f068faa)
 
-There are mounting holes on mount 1 for both an accelerometer and a omron/eddy probe.
+There are mounting holes on mount 1 for both an ADXL 345/343 accelerometer and a omron/eddy probe.
+
+![image](https://github.com/user-attachments/assets/8e3d96a2-d51d-413c-bfaf-cce85995a58e)
 
 # Wiring
-Everyone loves wiring! Since wiring can potentially be dangerous and it's hard to make good wiring diagrams, I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
+Everyone loves wiring! The following connetions need to have 2 pin JST-XH connectors crimped onto them in order to attach to the SKR Mini E3:
+* part cooling fan
+* hotend thermistor
+* Z endstop (if you choose to use it)
+
+I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
 * E - Extruder motor
 * Z - bottom center motor
@@ -74,7 +81,9 @@ Everyone loves wiring! Since wiring can potentially be dangerous and it's hard t
 
 ![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
+If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as i had to.) to do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
+
 # Finishing touches
-Attach the bowden tube and ziptie the extruder wires in place, try to keep the probe wires away from the stepper motor wires. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. slide the power inlet into the slot and put the back panel on.
+Attach the bowden tube, there are holes in the top left of mount-2 for a ziptie in order to secure the wires in place. Try to keep the probe wires away from the stepper motor wires. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. slide the power inlet into the slot and put the back panel on.
 
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
