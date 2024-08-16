@@ -72,6 +72,8 @@ Everyone loves wiring! The following connetions need to have 2 pin JST-XH connec
 * hotend thermistor
 * Z endstop (if you choose to use it)
 
+You should put some sort of sheathing around the extruder wires.
+
 I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
 * E - Extruder motor
