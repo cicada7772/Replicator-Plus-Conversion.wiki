@@ -1,4 +1,5 @@
 # Firmware
+This guide uses klipper firmware.
 
 BigTreeTech provides pre compiled images for the skr mini here:
 
