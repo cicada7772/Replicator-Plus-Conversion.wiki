@@ -12,8 +12,6 @@ The power supply can be removed by flipping the printer in its front, and pushin
 ## Toolhead
 The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
 
-## Bed
-If you do not plan to replace the bed skip this step. otherwise remove to build surface by pulling the handle toward you, and remove the plate with all the holes in it by raising the bed all the way to the top of the printer and unscrewing the 3 hex screws from the underside.
 # Modification
 I chose to mount the new power supply upright so the fan could pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. the back of the printer should look like this (the screw holes for the power supply are circled in red):
 
