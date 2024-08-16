@@ -1,5 +1,3 @@
-!This wiki is subject to change because I havent assembled the thing yet!
-
 Do you have a 5th generation makerbot replicator printer? Do you wish it could print anything other than PLA? Then you are in luck, I am a random dude on the internet and in this guide I will document how I made the replicator achieved just that.
 # Reconnaissance
 By removing the panel on the back of the printer I am able to see that both the power supply and mainboard are custom and will not be easily reusable. (you could probably figure out the power supply but I didn't bother.) The motion system is an H bot design and uses standard MOONS NEMA 17 motors, which are high quality stepper motors. There are no endstops on the xy axis, there is an endstop at the top of the z axis. The extruder is connected using an FFC and has a PCB in the carriage and another in the extruder which connect with pogo pins. The extruder motor is another MOONS NEMA 17.
