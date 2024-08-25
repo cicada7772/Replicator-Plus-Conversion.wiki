@@ -1,4 +1,4 @@
-#Goals
+# Goals
 In order to make the printer a more reliable and useful tool, I have a list of problems and features. Most of my issues with the current printer lie with the smart extruder (jamming, the duct falling off, drowning itself in plastic.) Therefor, the primary objective of this project is to replace it with something more robust. To achieve this, I will use a standard mainboard which will also allow the printer to take gcode generated from modern slicers with much more control than Makerbots slicer. The new board supports klipper firmware which enables faster more precise movement.
 
 # Reconnaissance
