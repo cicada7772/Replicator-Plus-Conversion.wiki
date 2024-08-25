@@ -38,31 +38,32 @@ This guide is for the e3d Hemera xs extruder. Make sure to also follow every ste
 
 You likely want to extend the wires on the stock fan to reach the back of the printer.
 
-Start by attaching the Hemera to mount-1 with four M3*4mm SHCS as illustrated below.
+Attach mount-2 to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and inserting four M3*5mm SHCS.
 
-![image](https://github.com/user-attachments/assets/a1a23b94-bc30-4fd2-8aca-730703e645ca)
-
-Attach mount-1 to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and inserting four M3*5mm SHCS.
-
-![image](https://github.com/user-attachments/assets/34d7aef6-dc42-41d0-9a99-6d3efbea8d70)
+![image](https://github.com/user-attachments/assets/a48691ce-e542-418e-832c-5395587e039f)
 
 Insert two M3 hexnuts into the hexagon shaped holes in mount-2.
 
-Use three M3*4mm SHCS to attach mount-2 to the other side of the hemera extruder.
+Use three M3*4mm SHCS to attach mount-2 to the side of the hemera extruder.
 
-![image](https://github.com/user-attachments/assets/a764ff97-589d-4b8b-9f2c-eeed9741c413)
+![image](https://github.com/user-attachments/assets/e4c5db1c-eb07-454b-a48f-c6f7f04e7fd5)
 
-Use three M3x8mm SHCS to secure mount-2 to the top of the metal plate.
+Attach mount-1 to the other side of the Hemera using four M3x4mm SHCS.
 
-![image](https://github.com/user-attachments/assets/cc7778d4-8e15-4e90-8882-91424b7fa65a)
+![image](https://github.com/user-attachments/assets/6acb4b0e-4600-463f-aa49-ff689cc263ee)
+
+Use two M3x8mm SHCS to secure mount-1 to the top of the metal plate.
+
+![image](https://github.com/user-attachments/assets/c24c803b-7896-4c96-a251-69de88053e0f)
 
 Put the part cooling duct where the dovetail is in the mount 2, depending on your print tolerances you may need to secure it with an M2 screw. Place the rectangular exhaust of the 5015 blower fan in the top of the duct such that the fan blades are visible. Now secure the fan with two M3*20mm SHCS.
 
-![image](https://github.com/user-attachments/assets/4d77ca56-e06e-4e3b-8abf-ce298f068faa)
+![image](https://github.com/user-attachments/assets/2839912e-15c3-423d-8b20-a10a1e76a5e5)
 
 There are mounting holes on mount 1 for both an ADXL 345/343 accelerometer and a omron/eddy probe.
 
-![image](https://github.com/user-attachments/assets/8e3d96a2-d51d-413c-bfaf-cce85995a58e)
+![image](https://github.com/user-attachments/assets/50ba690f-59a2-454e-8351-fc804708bfd2)
+![image](https://github.com/user-attachments/assets/762b06c7-dcdb-4935-ae69-a3cfab404bc0)
 
 # Wiring
 Everyone loves wiring! The following connetions need to have 2 pin JST-XH connectors crimped onto them in order to attach to the SKR Mini E3:
