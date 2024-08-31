@@ -32,7 +32,7 @@ First orient the 3d printed mount as shown below and then line up the slot with 
  
 ![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
 
-Now press fit the slot into the back of the printer (you may need to use a hammer.) Now mount the mainboard using M3*8mm SHCS.
+Now press fit the slot into the back of the printer (you may need to use a hammer, or glue depending on how tight it fits.) Now mount the mainboard using M3*8mm SHCS.
 ## Extruder
 This guide is for the e3d Hemera xs extruder. Make sure to also follow every step in the [Hemera XS manual](https://e3d-online.zendesk.com/hc/en-us/articles/360017204078-Hemera-Direct-V6-Assembly-Guide-Edition-2).
 
