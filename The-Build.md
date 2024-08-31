@@ -5,10 +5,10 @@ I found this step to be relatively straightforward, there is an official [Makerb
 
 **ONLY FOLLOW THE LISTED STEPS, FURTHER DISASSEMBLY COULD CAUSE IRREPARABLE DAMAGE!** 
 
-Follow steps 1, 2, 6, 7, 11
+Follow steps: 1, 2, 6, 7, 11
 
 ## Back
-The power supply can be removed by flipping the printer in its front, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the z endstop and HDMI. 
+The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the Z-endstop and HDMI. 
 ## Toolhead
 The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
 
