@@ -13,7 +13,7 @@ The power supply can be removed by flipping the printer in its front in order to
 The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
 
 # Modification
-I chose to mount the new power supply upright so the fan could pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. the back of the printer should look like this (the screw holes for the power supply are circled in red):
+I chose to mount the new power supply upright so the fan could better pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner   I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. There is a 3d printable jig to help with this in the STLs folder. The back of the printer should look like this (the screw holes for the power supply are circled in red):
 
 ![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
 
