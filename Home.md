@@ -1,14 +1,29 @@
-# What does this project change?
-The main goal of this project is to make the printer a more reliable and useful tool. Most of the issues with the current printer lie with the smart extruder (jamming, the duct falling off, drowning itself in plastic.) Therefor, the primary objective of this project is to replace it with something more robust, a E3D Hemera XS. This project will use a standard mainboard (SKR Mini E3 V3) which will also allow the printer to take gcode generated from modern slicers like Cura and derivatives of Slic3r, with much more control than Makerbots slicer. The mainboard supports Marlin and klipper firmware, this project uses klipper. Klipper can be configured from a web interface without being recompiled, which makes configuration of the printer a less painful process. klipper also allows faster, more precise movement than other firmwares, for more info see https://www.klipper3d.org/Features.html. This project includes an option for a heated bed which allows the printer to print a wider range of filaments with different mechanical properties.
+# Configurations
+This page serves to provide an overview of the functionality and assembly required for this project, this is by no means a complete parts list. for details see the bill of materials. There are mounts and firmware configuration files for all the recommended parts in this repository. Before we begin, it should be noted that neither of these include a screen or a camera, however most USB cameras are plug and play, and most screens require very little software change to work. They are not included because they add cost but no print performance.
 
-# Reconnaissance
-By removing the panel on the back of the printer I am able to see that both the power supply and mainboard are custom and will not be easily reusable. (you could probably figure out the power supply but I didn't bother.) The motion system is an H bot design and uses standard MOONS NEMA 17 motors, which are high quality stepper motors. There are no endstops on the XY axis, there is an endstop at the top of the z axis. The extruder is connected using an FFC and has a PCB in the carriage and another in the extruder which connect with pogo pins. The extruder motor is another MOONS NEMA 17.
+## Minimal
+The Minimal configuration only replaces The mainboard, power supply, and extruder. This is ideal if you want to get the printer running with the same functionality as before, with greater reliability plus modern software features. It is recommended to install a Bltouch or other physical contact probe, however you may choose to omit the probe and create a mesh manually. it should be noted that without a prove the bed must be removed for homing, as the extruder touches he bed before the endstop. Some of the features listed in the full configuration like input shaping can be achieved here, albeit with some manual tuning [TODO: link to input shaper docs].
 
-# Planning
-In order to connect the extruder, the original mainboard and wiring has to go. while this project uses a BigTreeTech SKR MINI E3, You may choose any mainboard that meets these requirements: 4 stepper outputs, and drivers capable of sensorless homing as the replicator plus does not have endstops. Because This project adds a heated bed to this printer, it replaces the stock power supply with a 350W 24V unit (Meanwell LRS-350-24.) I also added a BTT Eddy auto bed leveling probe. It should be noted that this probe will not fully work with the stock bed because the aluminum portion is not uniform. I suppose you could use it without the rapid scan function, and find locations on the bed without holes to probe. If you decide to keep the stock bed then maybe consider something like a klicky probe which uses physical contact with the build plate.
+*Note: A good place to cut cost here would be to use a cheaper extruder, if you are willing to make mounts for it*
 
-## Heated Bed (Optional)  
-The closest standard size bed to the stock bed was 200x300mm (measured 12 1/4 x 8 5/8 inches). I considered a PCB heated bed and a silicone heater with a custom aluminum plate, but figured the ladder would be to much work. I decided on a reprap MK2A PCB bed because of its availability, good size and ease of install. The build surface I chose is a PEI coated magnetic spring steel sheet for good part adhesion and easy removal.
+Needed parts:
 
-# BOM
-There is a bill of materials in the root of this project, the screws can be purchased as an assortment for cheap on places like Amazon, just make sure to choose one with all the listed sizes. There is also a section for a custom bed if you decide to make one.
+* SKR MINI E3 mainboard
+* E3D Hemera extruder 
+
+Recommended parts:
+
+* Bltouch ABL probe
+
+## Full
+This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. The full Conversion Includes a Heated bed, a 350 Watt power supply, a rapid scan probe, accelerometer, and a filament sensor. You are free to use whatever build surface you please, just check if it works with the eddy probe if you use that. A spring steel PEI sheet is recommended. The added features over the minimal configuration include the aforementioned wider range of materials, 10-20 second bed meshes, automatic print pausing when filament runs out, and input shaping to allow for easy high speed printing. 
+
+Recommended parts:
+
+* SKR MINI E3 mainboard
+* E3D Hemera extruder
+* Meanwell LRS-350
+* Reprap MK2A 200x300mm 
+* Bigtreetech eddy USB
+* ADXL343 board.
+* [filament sensor]
