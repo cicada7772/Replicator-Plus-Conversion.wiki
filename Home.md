@@ -17,7 +17,7 @@ Recommended parts:
 * Bltouch ABL probe
 
 ## Replicator#
-This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. The full Conversion Includes a Heated bed, a 350 Watt power supply, a rapid scan probe, accelerometer, and a filament sensor. You are free to use whatever build surface you please, just check if it works with the eddy probe if you use that. A spring steel PEI sheet is recommended. The added features over the minimal configuration include the aforementioned wider range of materials, 10-20 second bed meshes, automatic print pausing when filament runs out, and input shaping to allow for easy high speed printing. 
+This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. The full Conversion Includes a Heated bed, a 350 Watt power supply, and a rapid scan probe. You are free to use whatever build surface you please, just check if it works with the eddy probe if you use that. A spring steel PEI sheet is recommended. The added features over the minimal configuration include the aforementioned wider range of materials, 10-20 second bed meshes, automatic print pausing when filament runs out, and input shaping to allow for easy high speed printing. 
 
 Needed parts:
 
@@ -25,15 +25,20 @@ Needed parts:
 * E3D Hemera extruder
 * Meanwell LRS-350
 * Reprap MK2A 200x300mm
-
-Recommended parts:
- 
-* Bigtreetech eddy USB or Omron TL-Q5MC2-Z NPN NC Inductive Probe
+* Bigtreetech eddy USB (or other probe)
 
 ## Config agnostic additions
 
 This section points out a few sensors which work the same on both configs and add some functionality machine.
 
-* ADXL343/ADXL345 accelerometer board.
-* Filament sensor
-* Reverse bowden (see BOM)
+### ADXL343/ADXL345 accelerometer board.
+
+An accelerometer allows for quick calibration of an input shaper without [manual tuning](https://www.klipper3d.org/Resonance_Compensation.html), and can easily be retuned if the printer gets moved or modified. 
+
+### Filament sensor
+
+A filament sensor will allow the printer to detect when it runs out of filament and automatically pause the print. Additionally, some filament sensors like the smart filament sensor from bigtreetech can also see the movement of filament, and detect extruder jams.
+
+### Reverse bowden (see BOM)
+
+The Replicator plus came with a reverse bowden from factory, it simply keeps the toolhead from yanking the filament really hard which causes inconsistent extrusion. In certain situations the printer can tangle the filament on the spool or even knock the spool off of its holder. A reverse bowden is a fixed length PTFE tube that goes between the back of the printer and the toolhead, so that the length of filament stays constant throughout the machines travel.
