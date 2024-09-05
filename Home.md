@@ -1,7 +1,7 @@
 # Configurations
 This page serves to provide an overview of the functionality and assembly required for this project, this is by no means a complete parts list. for details see the bill of materials. There are mounts and firmware configuration files for all the recommended parts in this repository. Before we begin, it should be noted that neither of these include a screen or a camera, however most USB cameras are plug and play, and most screens require very little software change to work. They are not included because they add cost but no print performance.
 
-## Minimal
+## Replicator++
 The Minimal configuration only replaces The mainboard, power supply, and extruder. This is ideal if you want to get the printer running with the same functionality as before, with greater reliability plus modern software features. It is recommended to install a Bltouch or other physical contact probe, however you may choose to omit the probe and create a mesh manually. it should be noted that without a prove the bed must be removed for homing, as the extruder touches he bed before the endstop. Some of the features listed in the full configuration like input shaping can be achieved here, albeit with some manual tuning [TODO: link to input shaper docs].
 
 *Note: A good place to cut cost here would be to use a cheaper extruder, if you are willing to make mounts for it*
@@ -15,7 +15,7 @@ Recommended parts:
 
 * Bltouch ABL probe
 
-## Full
+## Replicator#
 This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. The full Conversion Includes a Heated bed, a 350 Watt power supply, a rapid scan probe, accelerometer, and a filament sensor. You are free to use whatever build surface you please, just check if it works with the eddy probe if you use that. A spring steel PEI sheet is recommended. The added features over the minimal configuration include the aforementioned wider range of materials, 10-20 second bed meshes, automatic print pausing when filament runs out, and input shaping to allow for easy high speed printing. 
 
 Recommended parts:
