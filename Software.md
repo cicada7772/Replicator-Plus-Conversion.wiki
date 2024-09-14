@@ -1,5 +1,5 @@
 # Firmware
-This guide uses Klipper firmware.
+This guide uses [Klipper](https://www.klipper3d.org/) firmware.
 
 BigTreeTech provides pre-compiled images for the SKR MINI E3 V3 here:
 
