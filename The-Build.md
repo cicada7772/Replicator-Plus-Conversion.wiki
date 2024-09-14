@@ -112,4 +112,8 @@ Insert the bowden tube into the extruder, ziptie or otherwise secure the wires t
 
 Put the back panel on with the original screws.
 
+# Reverse Bowden
+
+Thread the PC4-M6 pneumatic fitting into the 3d printed part. Put the groove of the 3d printed part over the protruding edge in the top middle the back panel. You may put glue in the groove to secure the part, or drill holes in the back panel for screws. Pass the desired length of bowden tube through the fitting by pressing down on the plastic piece of the fitting. The toolhead should be able to reach the opposite corner of the printer with a little bit of slack in the bowden tube.
+
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
