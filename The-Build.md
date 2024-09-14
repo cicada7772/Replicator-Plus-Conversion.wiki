@@ -1,4 +1,4 @@
-Consider flashing your mainboard before mounting it! Additional images can be found in the images folder in the root of the project.
+Consider flashing your mainboard before mounting it! Additional pictures can be found in the images folder in the root of the project.
 
 # Teardown
 I found this step to be relatively straightforward, there is an official [Makerbot teardown guide](https://www.manualslib.com/manual/1824920/Makerbot-ReplicatorPlus.html).
