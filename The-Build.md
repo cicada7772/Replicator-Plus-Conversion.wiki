@@ -36,11 +36,11 @@ Make sure that the voltage on your power supply is set correctly for your region
 
 MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING
 
-Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and two of the black wires
+Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and any two of the black wires
 
 ![image](https://github.com/user-attachments/assets/68e68733-236f-4939-a11c-6eaaf39df56d)
 
-Solder one of the black wires and the green wire together. The remaining black wire is the 12V- and the yellow wire is the 12V+.
+Solder one of the black wires and the green wire together. The remaining black wire is the 12V- and the yellow wire is the 12V+, which will be connected to the mainboard later.
 
 ## Mainboard (skr mini e3 v3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
