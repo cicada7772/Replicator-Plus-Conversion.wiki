@@ -78,7 +78,7 @@ Put the part cooling duct where the dovetail is in the mount 2, depending on you
 There are mounting holes on mount 1 for both an ADXL 345/343 accelerometer and a omron/eddy probe.
 
 ![image](https://github.com/user-attachments/assets/50ba690f-59a2-454e-8351-fc804708bfd2)
-![image](https://github.com/user-attachments/assets/762b06c7-dcdb-4935-ae69-a3cfab404bc0)
+![image](https://github.com/user-attachments/assets/0131d2b5-cb12-4c0f-af5b-3af9c9fcc37a)
 
 # Wiring
 Everyone loves wiring! The following connetions need to have 2 pin JST-XH connectors crimped onto them in order to attach to the SKR Mini E3:
