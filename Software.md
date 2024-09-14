@@ -7,6 +7,8 @@ https://github.com/bigtreetech/BIGTREETECH-SKR-mini-E3/raw/master/firmware/V3.0/
 
 ## Firmware Installation
 
+From the SKR-mini-E3 firmware readme:
+
 1. Rename the `firmware-USB.bin` to `firmware.bin`<br/>
 **Important:** If the file is not renamed, the bootloader will not be updated properly.
 2. Copy the `firmware.bin` to the root directory of SD card (make sure SD card is in FAT32 format)
