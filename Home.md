@@ -14,7 +14,7 @@ Recommended parts:
 * Bltouch ABL probe
 
 ## Replicator#
-The Replicator Sharp Includes a Heated bed, a 350 Watt power supply, and a rapid scan probe. This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. A spring steel PEI sheet is recommended, though its totally up to you. The added features over the minimal configuration include the aforementioned wider range of materials and 10-20 second bed meshes. 
+The Replicator Sharp Includes a Heated bed, a 350 Watt 24 Volt power supply, and a rapid scan probe. This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. For build surfaces, a spring steel PEI sheet is recommended, though its totally up to you. The added features over the minimal configuration include the aforementioned wider range of materials and 10-20 second bed meshes. The higher voltage also allows the printer to move significantly faster.
 
 Needed parts:
 
