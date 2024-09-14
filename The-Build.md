@@ -29,6 +29,19 @@ I found it easier to wire the power supply while it was outside the printer. I u
 ![image](https://github.com/user-attachments/assets/d1c82bc5-2e61-4191-be15-346c2c3821ee)
 
 Make sure that the voltage on your power supply is set correctly for your region, in the U.S this should be 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
+
+# Assembly
+
+## Replicator++ Power Supply
+
+MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING
+
+Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and two of the black wires
+
+![image](https://github.com/user-attachments/assets/68e68733-236f-4939-a11c-6eaaf39df56d)
+
+Solder one of the black wires and the green wire together. The remaining black wire is the 12V- and the yellow wire is the 12V+.
+
 ## Mainboard (skr mini e3 v3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
