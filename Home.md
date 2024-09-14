@@ -2,22 +2,19 @@
 This page serves to provide an overview of the functionality and assembly required for this project, this is by no means a complete parts list. for details see the bill of materials. There are mounts and firmware configuration files for all the recommended parts in this repository. Before we begin, it should be noted that neither of these include a screen or a camera, however most USB cameras are plug and play, and most screens require very little software change to work. They are not included because they add cost but no print performance.
 
 ## Replicator++
-This Minimal configuration only replaces The mainboard, power supply, and extruder. This is ideal if you want to get the printer running with the same functionality as before, with greater reliability plus modern software features. It is recommended to install a Bltouch or other physical contact probe, however you may choose to omit the probe and create a mesh manually. it should be noted that without a probe the bed must be removed for homing, as the extruder touches he bed before the endstop.
-
-*Note: A good place to cut cost here would be to use a cheaper extruder, if you are willing to make mounts for it*
+This Minimal configuration only replaces The mainboard and extruder. This is ideal if you want to get the printer running with the same functionality as before, with greater reliability plus modern software features. It is recommended to install a Bltouch or other physical contact probe, however you may choose to omit the probe and create a mesh manually. It should be noted that without a probe the bed must be removed for homing, as the extruder touches he bed before the endstop.
 
 Needed parts:
 
 * SKR MINI E3 mainboard
-* E3D Hemera extruder 
-* Meanwell LRS-150          [CHECK]
+* E3D Hemera extruder
 
 Recommended parts:
 
 * Bltouch ABL probe
 
 ## Replicator#
-This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. The full Conversion Includes a Heated bed, a 350 Watt power supply, and a rapid scan probe. You are free to use whatever build surface you please, just check if it works with the eddy probe if you use that. A spring steel PEI sheet is recommended. The added features over the minimal configuration include the aforementioned wider range of materials, 10-20 second bed meshes, automatic print pausing when filament runs out, and input shaping to allow for easy high speed printing. 
+The Replicator Sharp Includes a Heated bed, a 350 Watt power supply, and a rapid scan probe. This configuration allows the Replicator to print a wide range of filaments, including some engineering grade materials. A spring steel PEI sheet is recommended, though its totally up to you. The added features over the minimal configuration include the aforementioned wider range of materials and 10-20 second bed meshes. 
 
 Needed parts:
 
