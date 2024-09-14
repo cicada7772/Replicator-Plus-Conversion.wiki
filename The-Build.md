@@ -1,6 +1,6 @@
 Consider flashing your mainboard before mounting it! Additional pictures can be found in the images folder in the root of the project.
 
-# Teardown
+## Teardown
 I found this step to be relatively straightforward, there is an official [Makerbot teardown guide](https://www.manualslib.com/manual/1824920/Makerbot-ReplicatorPlus.html).
 
 **ONLY FOLLOW THE LISTED STEPS, FURTHER DISASSEMBLY COULD CAUSE IRREPARABLE DAMAGE!** 
@@ -10,11 +10,11 @@ Follow steps: 1, 2, 6, 7, 11
 ## Back
 Remove all wiring for the motors and toolhead, leaving  only the Z-endstop and HDMI. 
 ## Toolhead
-The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
+The toolhead can be completely disassembled, the 5015 blower fan is the only part needed, everything else can be scrapped.
 
 ## Replicator# Power Supply
 
-Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build#assembly)
+Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build#assembly).
 
 The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
 
@@ -28,32 +28,30 @@ I found it easier to wire the power supply while it was outside the printer. I u
 
 ![image](https://github.com/user-attachments/assets/d1c82bc5-2e61-4191-be15-346c2c3821ee)
 
-Make sure that the voltage on your power supply is set correctly for your region, in the U.S this should be 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
-
-# Assembly
+Make sure that the voltage on your power supply is set correctly for your region, in the U.S this should be 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. Now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. Line up the power supply and screw it in (don't over tighten you risk bending the housing.)
 
 ## Replicator++ Power Supply
 
-MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING
+MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING!
 
-Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and any two of the black wires
+Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and any two of the black wires.
 
 ![image](https://github.com/user-attachments/assets/68e68733-236f-4939-a11c-6eaaf39df56d)
 
 Solder one of the black wires and the green wire together. The remaining black wire is the 12V- and the yellow wire is the 12V+, which will be connected to the mainboard later.
 
-## Mainboard (skr mini e3 v3)
+## Mainboard (SKR Mini E3 V3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
 ![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
 
-Now press fit the slot into the back of the printer (you may need to use a hammer, or glue depending on how tight it fits.) Now mount the mainboard using M3*8mm SHCS.
+Now press fit the slot into the back of the printer (you may need to use a hammer, or glue depending on how tight it fits.) Now mount the mainboard using M3*8mm SHCS and the spacers in between the board and mount.
 ## Extruder
-This guide is for the e3d Hemera xs extruder. Make sure to also follow every step in the [Hemera XS manual](https://e3d-online.zendesk.com/hc/en-us/articles/360017204078-Hemera-Direct-V6-Assembly-Guide-Edition-2).
+This guide is for the E3D Hemera XS extruder. Make sure to also follow every step in the [Hemera XS manual](https://e3d-online.zendesk.com/hc/en-us/articles/360017204078-Hemera-Direct-V6-Assembly-Guide-Edition-2).
 
-You likely want to extend the wires on the stock fan to reach the back of the printer.
+You likely want to extend the wires on the stock 5015 blower fan to reach the back of the printer.
 
-Attach mount-2 to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the x-carriage, lining up the mount where the screws were and inserting four M3*5mm SHCS.
+Attach mount-2 to the metal plate that attaches the two rail carriages together on the printer by removing the four vertical screws from the X-carriage, lining up the mount where the screws were and inserting four M3*5mm SHCS.
 
 ![image](https://github.com/user-attachments/assets/a48691ce-e542-418e-832c-5395587e039f)
 
@@ -75,18 +73,18 @@ Put the part cooling duct where the dovetail is in the mount 2, depending on you
 
 ![image](https://github.com/user-attachments/assets/2839912e-15c3-423d-8b20-a10a1e76a5e5)
 
-There are mounting holes on mount 1 for both an ADXL 345/343 accelerometer and a omron/eddy probe.
+There are mounting holes on mount 1 for both an ADXL 345/343 accelerometer and a omron/eddy or bltouch style probe.
 
 ![image](https://github.com/user-attachments/assets/50ba690f-59a2-454e-8351-fc804708bfd2)
 ![image](https://github.com/user-attachments/assets/0131d2b5-cb12-4c0f-af5b-3af9c9fcc37a)
 
 # Wiring
-Everyone loves wiring! The following connetions need to have 2 pin JST-XH connectors crimped onto them in order to attach to the SKR Mini E3:
+Everyone loves wiring! The following connections need to have 2 pin JST-XH connectors crimped onto them in order to attach to the SKR Mini E3:
 * part cooling fan
 * hotend thermistor
-* Z endstop (if you choose to use it)
+* Z endstop (if you do not have a probe)
 
-You should put some sort of sheathing around the extruder wires.
+You should put some sort of sheathing around the wires, expandable braided sleeving is recommended.
 
 I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
@@ -97,9 +95,15 @@ I have elected to use the wiring steps from the Voron0 assembly manual as they a
 
 ![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
-If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as i had to.) to do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
+If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as I had to.) to do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
+
+![IMG_20240813_204058](https://github.com/user-attachments/assets/f816f409-dbda-4ab7-8a7b-2db576a7c3db)
+
 
 # Finishing touches
-Attach the bowden tube, there are holes in the top left of mount-2 for a ziptie in order to secure the wires in place. Try to keep the probe wires away from the stepper motor wires. I had to resize the hole in the back panel to fit my power inlet using pliers and a file to rip the slotted part out. slide the power inlet into the slot and put the back panel on.
+Insert the bowden tube into the extruder, ziptie or otherwise secure the wires to the bowden tube. Try to keep the probe wires away from the stepper motor wires. 
+
+## Replicator# Power Inlet
+Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. Put the back panel back on with the original screws.
 
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
