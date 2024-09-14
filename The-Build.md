@@ -8,25 +8,27 @@ I found this step to be relatively straightforward, there is an official [Makerb
 Follow steps: 1, 2, 6, 7, 11
 
 ## Back
-The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out. I removed all wiring for the motors and toolhead, leaving  only the Z-endstop and HDMI. 
+Remove all wiring for the motors and toolhead, leaving  only the Z-endstop and HDMI. 
 ## Toolhead
 The toolhead should be completely disassembled, the 5010 blower fan is the only part needed, everything else can be scrapped.
 
-# Modification
-I chose to mount the new power supply upright so the fan could better pull in air through the back panel. To achieve this I cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner   I then drilled two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. There is a 3d printable jig to help with this in the STLs folder. The back of the printer should look like this (the screw holes for the power supply are circled in red):
+## Replicator# Power Supply
+
+Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build/_edit#assembly)
+
+The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
+
+The new power supply is mounted upright so the fan can better pull in air through the back panel. Cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner. Then drill two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. The back of the printer should look like this (the screw holes for the power supply are circled in red):
 
 ![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
 
-# Assembly
-The fun part
-## Power supply
 I found it easier to wire the power supply while it was outside the printer. I used the instructions from the voron0 manual here.
 
 ![image](https://github.com/user-attachments/assets/72008d0c-4cfc-40e5-8b7f-7e6d6d973648)
 
 ![image](https://github.com/user-attachments/assets/d1c82bc5-2e61-4191-be15-346c2c3821ee)
 
-Make sure that the voltage on your power supply is set correctly, I am in the U.S so I am using 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
+Make sure that the voltage on your power supply is set correctly for your region, in the U.S this should be 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. line up the power supply and screw it in (don't over tighten you risk bending the housing.)
 ## Mainboard (skr mini e3 v3)
 First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
  
