@@ -14,7 +14,7 @@ The toolhead can be completely disassembled, the 5015 blower fan is the only par
 
 ## Replicator# Power Supply
 
-Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build#assembly).
+Replicator++ skip to [Replicator++ Power Supply](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build#replicator-power-supply-1).
 
 The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
 
@@ -31,6 +31,8 @@ I found it easier to wire the power supply while it was outside the printer. I u
 Make sure that the voltage on your power supply is set correctly for your region, in the U.S this should be 115V. Connect 500mm 16AWG wires to both the V+ and V- terminals. Now that the power supply is wired, put two M4*16 FHCS into the holes drilled earlier, they should be flush with the plastic. Line up the power supply and screw it in (don't over tighten you risk bending the housing.)
 
 ## Replicator++ Power Supply
+
+Replicator# skip this step.
 
 MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING!
 
@@ -99,11 +101,12 @@ If your extruder motor makes a buzzing or clicking sound and does not spin, you 
 
 ![IMG_20240813_204058](https://github.com/user-attachments/assets/f816f409-dbda-4ab7-8a7b-2db576a7c3db)
 
+## Replicator# Power Inlet
+Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. 
 
 # Finishing touches
 Insert the bowden tube into the extruder, ziptie or otherwise secure the wires to the bowden tube. Try to keep the probe wires away from the stepper motor wires. 
 
-## Replicator# Power Inlet
-Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. Put the back panel back on with the original screws.
+Put the back panel on with the original screws.
 
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
