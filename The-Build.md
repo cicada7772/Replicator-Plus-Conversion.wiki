@@ -20,9 +20,10 @@ Replicator++ skip to [Replicator++ Power Supply](https://github.com/cicada7772/R
 
 The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
 
-The new power supply is mounted upright so the fan can better pull in air through the back panel. Cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner and slide it to where it looks like the psu mounting holes would be. Then drill two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. The back of the printer should look like this (the screw holes for the power supply are circled in red):
+The new power supply is mounted upright so the fan can better pull in air through the back panel. Cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner and slide it to be level with the second threaded insert on the back right side of the printer (shown below.) Then drill two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. The back of the printer should look like this (the screw holes for the power supply are circled in red):
 
-![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
+![349610559-35a5e518-7c00-414d-841d-e33482b0326b](https://github.com/user-attachments/assets/e8420ad3-71dd-4904-ae01-db55647b9762)
+
 
 I found it easier to wire the power supply while it was outside the printer. I used the instructions from the voron0 manual here.
 
@@ -99,7 +100,7 @@ I have elected to use the wiring steps from the Voron0 assembly manual as they a
 
 ![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
-If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as I had to.) to do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
+If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as I had to.) To do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
 
 ![IMG_20240813_204058](https://github.com/user-attachments/assets/f816f409-dbda-4ab7-8a7b-2db576a7c3db)
 
