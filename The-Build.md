@@ -20,7 +20,7 @@ Replicator++ skip to [Replicator++ Power Supply](https://github.com/cicada7772/R
 
 The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
 
-The new power supply is mounted upright so the fan can better pull in air through the back panel. Cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner. Then drill two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. The back of the printer should look like this (the screw holes for the power supply are circled in red):
+The new power supply is mounted upright so the fan can better pull in air through the back panel. Cut off the three posts for the filament holder to be level with the grid pattern. To mount the power supply use the provided PSU-jig part, position it against the corner and slide it to where it looks like the psu mounting holes would be. Then drill two 4.5mm holes 50mm apart in the back wall and countersunk them because the bed platform moves very close to the wall. The back of the printer should look like this (the screw holes for the power supply are circled in red):
 
 ![IMG_20240715_173330](https://github.com/user-attachments/assets/35a5e518-7c00-414d-841d-e33482b0326b)
 
