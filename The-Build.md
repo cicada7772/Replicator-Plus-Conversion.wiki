@@ -14,7 +14,7 @@ The toolhead should be completely disassembled, the 5010 blower fan is the only 
 
 ## Replicator# Power Supply
 
-Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build/_edit#assembly)
+Replicator++ skip to [Assembly](https://github.com/cicada7772/Replicator-Plus-Conversion/wiki/The-Build#assembly)
 
 The power supply can be removed by flipping the printer in its front in order to access the bottom, and pushing the white nubs in (I used a screwdriver,) then the power supply can be easily unscrewed and pulled out.
 
