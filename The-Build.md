@@ -11,6 +11,8 @@ I found this step to be relatively straightforward, there is an official [Makerb
 
 Follow steps: 1, 2, 6, 7, 11
 
+Make sure to hold onto the filament drawer, the bowden tube will be reused later on.
+
 ## Back
 Remove all wiring for the motors and toolhead, leaving  only the Z-endstop and HDMI. 
 ## Toolhead
@@ -109,13 +111,13 @@ If your extruder motor makes a buzzing or clicking sound and does not spin, you 
 ## Replicator# Power Inlet
 Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. 
 
-# Finishing touches
-Insert the bowden tube into the extruder, ziptie or otherwise secure the wires to the bowden tube. Try to keep the probe wires away from the stepper motor wires. 
-
-Put the back panel on with the original screws.
-
 # Reverse Bowden
 
-Thread the PC4-M6 pneumatic fitting into the 3d printed part. Put the groove of the 3d printed part over the protruding edge in the top middle the back panel. You may put glue in the groove to secure the part, or drill holes in the back panel for screws. Pass the desired length of bowden tube through the fitting by pressing down on the plastic piece of the fitting. The toolhead should be able to reach the opposite corner of the printer with a little bit of slack in the bowden tube.
+Remove the red piece with the bowden tube by removing the two screws and pushing really hard on the tab, it should pop out. Place the red piece on the printed part such that the screw holes line up and the clip fits inside the recessed cavity. Secure it in place with the original screws. Put the groove of the 3d printed part over the protruding edge in the top middle the back panel. You may put glue in the groove to secure the part, or drill holes in the back panel for screws. The toolhead should be able to reach the opposite corner of the printer with a little bit of slack in the bowden tube, you may cut the tube to length and insert it into the extruder. The printed part also has a hole for an M6 threaded pneumatic fitting.
+
+# Finishing touches
+Ziptie or otherwise secure the wires to the bowden tube. Try to keep the probe wires away from the stepper motor wires. 
+
+Put the back panel on with the original screws.
 
 All done? Head over to [Software](https://github.com/cicada7772/ReplicatorPlusConversion/wiki/Software)!
