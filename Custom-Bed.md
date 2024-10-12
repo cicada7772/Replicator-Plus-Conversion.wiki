@@ -39,7 +39,7 @@ If you do not have a MK3 heated bed, please refer to the documentation for your 
 For the MK3 heater wiring read the section on reprap:
 https://reprap.org/wiki/PCB_Heatbed#MK3_ALU-Heatbed_Dual_Power 
 
-The thermistor should be placed in little hole in the center of the bed. If there are pads next to the hole then solder it to them, if there are not then run the wires back to the rest of the wires at the front. If your bed has pads by the thermistor hole, the connections will be down by the other terminals. Secure the thermistor in place with silicone sealant.
+The thermistor should be placed in the little hole in the center of the bed. If there are pads next to the hole then solder it to them, if there are not then run the wires back to the rest of the wires at the back. If your bed has pads by the thermistor hole, the connections will be down by the other terminals. Secure the thermistor in place with silicone sealant.
 
 # Final Assembly
 
