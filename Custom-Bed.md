@@ -1,4 +1,5 @@
-This guide uses the 200x300mm reprap MK3 heated bed. other heated beds can be installed with the same type of process, make sure to check that they fit in the printer first.
+> [!NOTE] 
+> This guide uses the 200x300mm reprap MK3 heated bed. Other heated beds can be installed with the same general process, just make sure to check that they fit in the printer first.
 
 # Overview 
 ![IMG_20241012_151243](https://github.com/user-attachments/assets/10d4672a-bfe0-4ca3-885f-5b56f5d38b1a)
