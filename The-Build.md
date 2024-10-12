@@ -1,6 +1,8 @@
-Consider flashing your mainboard before mounting it! 
+> [!TIP]
+> Consider flashing your mainboard before mounting it! 
 
-Additional pictures can be found in the images folder in the root of the project.
+> [!TIP]
+> Additional pictures can be found in the images folder in the root of the project for reference.
 
 # Assembly
 
