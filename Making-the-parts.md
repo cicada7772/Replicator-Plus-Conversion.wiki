@@ -1,6 +1,7 @@
 # 3D printed parts
 
-**DO NOT PRINT THE TOOLHEAD PARTS OUT OF PLA**
+> [!IMPORTANT]
+> **DO NOT PRINT THE TOOLHEAD PARTS OUT OF PLA**
 
 Due to the parts mounting directly to the stepper motor which can reach up to 85°C, toolhead parts should be printed in a material with higher heat resistance like ABS or PETG. For reference the glass transition temperature of most PLAs is about 60°C.
 
