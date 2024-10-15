@@ -113,6 +113,23 @@ If your extruder motor makes a buzzing or clicking sound and does not spin, you 
 ## Replicator# Power Inlet
 Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. 
 
+## Camera
+
+If you wish to connect the built in camera to the print interface, Its pretty simple. 
+1. Get any USB cable that has a USB A end that is long enough to reach your co-processor (not an expensive cable)
+2. Remove the camera from the printer by inserting a flathead screwdriver into the tab on the top of the camera and popping the clip out.
+>[!TIP]
+> The holes in the sides of the camera lead to the PCB, To avoid damaging the PCB do not use these holes to pry the camera out.
+3. Disconnect the camera cable from the front of the printer, and pull the camera out.
+4. Cut the end of the camera cable not attached to the camera.
+5. Cut the end of the USB cable that is not USB A. 
+6. Using wire strippers, remove about some of the shell of the USB cable, and strip the ends of the wires inside (there should be four.)
+7. Do the same for the camera cable, and solder the two cables together according to the diagram below:
+![image](https://github.com/user-attachments/assets/69cc02d4-46b2-447d-892c-21b185980341)
+
+8. Route the wire along the top of the printer under the linear rail, make sure to secure it with glue or something.
+9. Re-mount the camera by clipping it back into place and connect the USB to your co-processor.
+
 # Reverse Bowden
 
 Remove the red piece with the bowden tube by removing the two screws and pushing really hard on the tab, it should pop out. Place the red piece on the printed part such that the screw holes line up and the clip fits inside the recessed cavity. Secure it in place with the original screws. Put the groove of the 3d printed part over the protruding edge in the top middle the back panel. You may put glue in the groove to secure the part, or drill holes in the back panel for screws. The toolhead should be able to reach the opposite corner of the printer with a little bit of slack in the bowden tube, you may cut the tube to length and insert it into the extruder. The printed part also has a hole for an M6 threaded pneumatic fitting.
