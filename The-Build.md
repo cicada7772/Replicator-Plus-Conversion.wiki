@@ -100,9 +100,9 @@ You should put some sort of sheathing around the wires, expandable braided sleev
 I have elected to use the wiring steps from the Voron0 assembly manual as they are the same for this build. 
 
 * E - Extruder motor
-* Z - bottom center motor
-* A - top left motor
-* B - top right motor
+* Z - Bottom center motor
+* A - Top right motor
+* B - Top left motor
 
 ![image](https://github.com/user-attachments/assets/fa05f192-9b6a-4e0f-870a-de0a07850161)
 
