@@ -41,9 +41,11 @@ Make sure that the voltage on your power supply is set correctly for your region
 
 ## Replicator++ Power Supply
 
-Replicator# skip this step.
+> [!Note]
+> Replicator# skip this step.
 
-MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING!
+>[!IMPORTANT]
+>MAKE SURE THE POWER SUPPLY IS UNPLUGGED AND THE POWER SWITCH IS TURNED OFF BEFORE PROCEEDING!
 
 Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and any two of the black wires.
 
@@ -123,7 +125,7 @@ If you wish to connect the built in camera to the print interface, Its pretty si
 3. Disconnect the camera cable from the front of the printer, and pull the camera out.
 4. Cut the end of the camera cable not attached to the camera.
 5. Cut the end of the USB cable that is not USB A. 
-6. Using wire strippers, remove about some of the shell of the USB cable, and strip the ends of the wires inside (there should be four.)
+6. Using wire strippers, remove about some of the shell of the USB cable. Depending on the type of usb cable you have, there could be between 4 and 24 cables, only the colored wires below are needed.
 7. Do the same for the camera cable, and solder the two cables together according to the diagram below:
 ![image](https://github.com/user-attachments/assets/69cc02d4-46b2-447d-892c-21b185980341)
 
