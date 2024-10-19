@@ -49,16 +49,27 @@ Make sure that the voltage on your power supply is set correctly for your region
 
 Find the 20 pin connector, close to the connector, cut the yellow wire, green wire and any two of the black wires.
 
-![image](https://github.com/user-attachments/assets/68e68733-236f-4939-a11c-6eaaf39df56d)
+![20pin](https://github.com/user-attachments/assets/dd0d936f-9f6e-418e-9b49-e7008cc5ba2b)
 
 Solder one of the black wires and the green wire together. The remaining black wire is the 12V- and the yellow wire is the 12V+, which will be connected to the mainboard later.
 
-## Mainboard (SKR Mini E3 V3)
-First orient the 3d printed mount as shown below and then line up the slot with the grid pattern on the back of the printer. 
- 
-![Screenshot from 2024-07-17 15-35-46](https://github.com/user-attachments/assets/ff2a5701-7def-4b3f-8401-63b707e84e9c)
+## Electronics
+1. Mount the SKR Mini to the printed mount with M3*12 SHCS, such that the spacers are between the mount and the board.
+2. Mount the Raspberry pi to its printed mount with M2x12 SHCS, using the spacers as before.
+3. Line up the mounts in the positions shown below:
 
-Now press fit the slot into the back of the printer (you may need to use a hammer, or glue depending on how tight it fits.) Now mount the mainboard using M3*12mm solid head cap screws (SHCS) and the spacers in between the board and mount.
+![Electronic mounts](https://github.com/user-attachments/assets/e93d7b2f-828a-4c03-b4f8-9df103eab655)\
+(The rpi mount shown is outdated, but the position is the same.)
+
+The boards should be oriented like so:
+![complete electronics](https://github.com/user-attachments/assets/a2631261-f5f4-48d6-b92f-311ff1dbaa0e)
+
+> [!TIP]
+> You probably want to have a running OS on the pi before gluing it down!
+
+The mounts should fit nicely into those positions. verify that they do fit, then put some hot glue in the slot on the mounts and attach them. 
+
+
 ## Extruder
 This guide is for the E3D Hemera XS extruder. Make sure to also follow every step in the [Hemera XS manual](https://e3d-online.zendesk.com/hc/en-us/articles/360017204078-Hemera-Direct-V6-Assembly-Guide-Edition-2).
 
@@ -110,7 +121,7 @@ I have elected to use the wiring steps from the Voron0 assembly manual as they a
 
 If your extruder motor makes a buzzing or clicking sound and does not spin, you probably have to swap the middle two wires on the connector (as I had to.) To do this simply use a pair of tweezers or another pointy object to lift the plastic tab of the connector and gently pull the wire at the same time, take care not to snap the plastic tabs off.
 
-![IMG_20240813_204058](https://github.com/user-attachments/assets/f816f409-dbda-4ab7-8a7b-2db576a7c3db)
+![pinswap](https://github.com/user-attachments/assets/8eaba71a-6b0d-40d0-82ff-9b6ea29c60d4)
 
 ## Replicator# Power Inlet
 Depending on your inlet, you may have to print a housing with screw holes for mounting. Resize the hole in the back panel to fit my power inlet by cutting the slotted part. Lay the inlet over the hole so that the wires clear the sides, and mark the screw holes to be drilled. Drill out the holes and secure the inlet using M3*10 SHCS and M3 hexnuts. 
