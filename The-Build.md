@@ -118,7 +118,7 @@ Depending on your inlet, you may have to print a housing with screw holes for mo
 ## Camera
 
 If you wish to connect the built in camera to the print interface, Its pretty simple. 
-1. Get any USB cable that has a USB A end that is long enough to reach your co-processor (not an expensive cable)
+1. Get any USB cable that has a USB A end that is long enough to reach your co-processor (USB 2.0 is recommended for simplicity, but newer cables will still work.)
 2. Remove the camera from the printer by inserting a flathead screwdriver into the tab on the top of the camera and popping the clip out.
 >[!TIP]
 > The holes in the sides of the camera lead to the PCB, To avoid damaging the PCB do not use these holes to pry the camera out.
